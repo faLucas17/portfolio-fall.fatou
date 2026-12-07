@@ -328,3 +328,4 @@ a.filter img { width: 16px; height: 16px; }
 .project__media:has(.project__logo) { background: radial-gradient(circle at 50% 40%, #FFFFFF 0%, #F3F9FF 70%); }
 .project__media:has(.project__logo) { overflow: hidden; }
 .project__media > img.project__logo { position: static; width: auto; height: auto; max-height: 150px; max-width: 80%; object-fit: contain; filter: drop-shadow(0 8px 16px rgba(3, 105, 161, .12)); }
+.project__media--sombre:has(.project__logo) { background: radial-gradient(circle at 50% 40%, #5A4030 0%, #2E211A 75%); }

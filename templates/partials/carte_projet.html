@@ -1,15 +1,15 @@
 {% load static icones %}
 <article class="card project reveal" data-cat="{{ p.categorie }}">
-  <div class="project__media">
+  <div class="project__media{% if p.logo and 'glowluxe' in p.logo %} project__media--sombre{% endif %}">
     {% if p.logo %}
       <img class="project__logo" src="{% static p.logo %}" alt="Logo de {{ p.titre }}" loading="lazy">
     {% elif p.image_url %}
       <img src="{{ p.image_url }}" alt="Capture de {{ p.titre }}" loading="lazy">
     {% else %}
       <div class="glass-icon glass-icon--lg">{% icone p.icone %}</div>
-      <div class="project__logos">
-        {% logos_uniques p.liste_technos as logos %}{% for nom, url in logos %}<img src="{{ url }}" alt="{{ nom }}" title="{{ nom }}" width="26" height="26">{% endfor %}
-      </div>
+      {% logos_uniques p.liste_technos as logos %}{% if logos %}
+      <div class="project__logos">{% for nom, url in logos %}<img src="{{ url }}" alt="{{ nom }}" title="{{ nom }}" width="26" height="26">{% endfor %}</div>
+      {% endif %}
     {% endif %}
     <span class="status status--{{ p.statut }}">{{ p.get_statut_display }}</span>
   </div>

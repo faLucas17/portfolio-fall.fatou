@@ -5,7 +5,7 @@ Pour tout réinitialiser : python manage.py charger_contenu --reset
 """
 from django.core.management.base import BaseCommand
 
-from portfolio.contenu import A_PROPOS, ACCROCHE, AL_BARAKAH, BAYT_AL_ILM, GLOWLUXE
+from portfolio.contenu import A_PROPOS, ACCROCHE, AL_BARAKAH, BAYT_AL_ILM, GLOWLUXE, LOGOS
 from portfolio.models import GroupeCompetences, Parcours, Profil, Projet, Service
 
 PROJETS = [
@@ -192,6 +192,8 @@ class Command(BaseCommand):
 
         for p in PROJETS:
             Projet.objects.create(**dict(p))
+        for titre, logo in LOGOS.items():
+            Projet.objects.filter(titre=titre).update(logo=logo)
         for i, (icone, titre, desc) in enumerate(SERVICES, 1):
             Service.objects.create(icone=icone, titre=titre, description=desc, ordre=i)
         for type_, titre, org, periode, desc, ordre in PARCOURS:

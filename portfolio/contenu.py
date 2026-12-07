@@ -79,3 +79,13 @@ AL_BARAKAH = dict(
     icone="shield-check",
     ordre=6,
 )
+
+
+# Logos des projets (fichiers dans static/img/projets/), appliqués après création
+LOGOS = {
+    "Lexora": "img/projets/lexora.png",
+    "KSJI, Kébé Services Juridiques Islamiques": "img/projets/ksji.png",
+    "Bayt Al-Ilm CATK": "img/projets/bayt-al-ilm.png",
+    "GlowLuxe By Sofa": "img/projets/glowluxe.png",
+    "Al-Barakah": "img/projets/al-barakah.png",
+}
