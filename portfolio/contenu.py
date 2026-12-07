@@ -88,4 +88,5 @@ LOGOS = {
     "Bayt Al-Ilm CATK": "img/projets/bayt-al-ilm.png",
     "GlowLuxe By Sofa": "img/projets/glowluxe.png",
     "Al-Barakah": "img/projets/al-barakah.png",
+    "Teranga Voyages": "img/projets/teranga-voyages.png",
 }
