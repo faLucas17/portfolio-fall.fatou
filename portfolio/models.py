@@ -88,6 +88,10 @@ class Projet(models.Model):
     image_url = models.URLField(
         "Lien d'une capture d'écran (optionnel)", blank=True
     )
+    logo = models.CharField(
+        "Logo (optionnel)", max_length=200, blank=True,
+        help_text="Fichier placé dans static/img/projets/, par exemple : img/projets/al-barakah.png",
+    )
     icone = models.CharField(
         max_length=40, default="code-xml",
         help_text="Nom d'icône affichée si aucune capture n'est fournie (voir static/img/icons).",

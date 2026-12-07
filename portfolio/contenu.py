@@ -75,6 +75,7 @@ AL_BARAKAH = dict(
     categorie="perso",
     statut="en_ligne",
     lien_demo="https://al-barakah-366t.onrender.com",
+    logo="img/projets/al-barakah.png",
     icone="shield-check",
     ordre=6,
 )

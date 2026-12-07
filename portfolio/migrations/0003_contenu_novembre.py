@@ -20,7 +20,8 @@ def appliquer(apps, schema_editor):
     Profil.objects.filter(pk=1).update(a_propos=A_PROPOS, accroche=ACCROCHE)
     Projet.objects.filter(titre="GlowLuxe By Sofa").update(**GLOWLUXE)
     if not Projet.objects.filter(titre=AL_BARAKAH["titre"]).exists():
-        Projet.objects.create(**AL_BARAKAH)
+        # Seulement les champs qui existent à ce stade des migrations
+        Projet.objects.create(**{k: v for k, v in AL_BARAKAH.items() if k != "logo"})
 
 
 class Migration(migrations.Migration):

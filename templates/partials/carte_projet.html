@@ -1,7 +1,9 @@
 {% load static icones %}
 <article class="card project reveal" data-cat="{{ p.categorie }}">
   <div class="project__media">
-    {% if p.image_url %}
+    {% if p.logo %}
+      <img class="project__logo" src="{% static p.logo %}" alt="Logo de {{ p.titre }}" loading="lazy">
+    {% elif p.image_url %}
       <img src="{{ p.image_url }}" alt="Capture de {{ p.titre }}" loading="lazy">
     {% else %}
       <div class="glass-icon glass-icon--lg">{% icone p.icone %}</div>

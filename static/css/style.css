@@ -323,3 +323,8 @@ a.filter img { width: 16px; height: 16px; }
 .stats { gap: 1.6rem; }
 .card .btn--glass { border: 1px solid var(--sky-light); box-shadow: none; color: var(--sky-deep); }
 .card .btn--glass:hover { background: var(--sky-soft); }
+
+/* Logo d'un projet sur sa carte */
+.project__media:has(.project__logo) { background: radial-gradient(circle at 50% 40%, #FFFFFF 0%, #F3F9FF 70%); }
+.project__media:has(.project__logo) { overflow: hidden; }
+.project__media > img.project__logo { position: static; width: auto; height: auto; max-height: 150px; max-width: 80%; object-fit: contain; filter: drop-shadow(0 8px 16px rgba(3, 105, 161, .12)); }

@@ -6,7 +6,7 @@ from portfolio.contenu import AL_BARAKAH
 
 def appliquer(apps, schema_editor):
     Projet = apps.get_model("portfolio", "Projet")
-    champs = {k: v for k, v in AL_BARAKAH.items() if k not in ("titre", "ordre", "icone")}
+    champs = {k: v for k, v in AL_BARAKAH.items() if k not in ("titre", "ordre", "icone", "logo")}
     Projet.objects.filter(titre="Al-Barakah").update(**champs)
 
 
