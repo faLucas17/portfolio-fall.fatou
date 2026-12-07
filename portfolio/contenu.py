@@ -59,19 +59,22 @@ BAYT_AL_ILM = dict(
 
 AL_BARAKAH = dict(
     titre="Al-Barakah",
-    sous_titre="Plateforme de Zakat et de dons",
+    sous_titre="Plateforme de collecte et de redistribution de la Zakat",
     description=(
-        "Plateforme pour calculer sa Zakat, faire des dons et suivre des campagnes de collecte. "
+        "Plateforme pour calculer sa Zakat, faire un don en ligne et suivre où va l'argent. "
         "Le projet est parti d'un cahier des charges et d'un document technique que j'ai rédigés en LaTeX."
     ),
     points_cles=(
-        "Calcul de la Zakat\n"
-        "Dons et campagnes de collecte\n"
-        "Environnement conteneurisé avec Docker, déploiement prévu sur Render"
+        "Calculateur de Zakat (épargne, or, marchandises, dettes), nissab mis à jour selon le cours de l'or\n"
+        "Dons de Zakat al-Mal, Zakat al-Fitr, Sadaqa et Waqf par Wave, Orange Money, Free Money ou carte\n"
+        "Campagnes de collecte avec barre de progression\n"
+        "Pages Bénéficiaires et Transparence sur la répartition des fonds\n"
+        "Formulaire de demande d'aide, espace membre, installable sur téléphone"
     ),
     technologies="Laravel, Docker, Render",
     categorie="perso",
-    statut="en_cours",
+    statut="en_ligne",
+    lien_demo="https://al-barakah-366t.onrender.com",
     icone="shield-check",
     ordre=6,
 )
